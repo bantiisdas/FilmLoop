@@ -9,7 +9,7 @@ const TabIcon = ({ focused, icon, title }) => {
     return (
       <ImageBackground
         source={images.highlight}
-        className="flex flex-row flex-1 w-full min-w-[112px] min-h-16 mt-5 justify-center items-center rounded-full overflow-hidden"
+        className="flex flex-row flex-1 w-full min-w-[112px] min-h-[48px] mt-5 justify-center items-center rounded-full overflow-hidden"
       >
         <Image source={icon} tintColor="#151312" className="size-5" />
         <Text className="text-secondary text-base font-semibold ml-2">
